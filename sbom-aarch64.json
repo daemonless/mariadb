@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T13:51:45Z",
+  "generated": "2026-11-19T05:50:40Z",
   "image": "mariadb",
   "tags": {
     "10.11-pkg-latest-aarch64": {
       "app_version": "10.11.19",
       "arch": "aarch64",
-      "generated": "2026-11-04T13:47:37Z",
+      "generated": "2026-11-19T05:45:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -424,7 +424,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -438,7 +438,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
@@ -489,7 +489,7 @@
     "11.4-pkg-latest-aarch64": {
       "app_version": "11.4.13",
       "arch": "aarch64",
-      "generated": "2026-11-04T13:47:42Z",
+      "generated": "2026-11-19T05:45:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -908,7 +908,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -922,7 +922,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
@@ -973,7 +973,7 @@
     "11.8-pkg-latest-aarch64": {
       "app_version": "11.8.9",
       "arch": "aarch64",
-      "generated": "2026-11-04T13:47:47Z",
+      "generated": "2026-11-19T05:45:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1392,7 +1392,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -1406,7 +1406,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
@@ -1457,7 +1457,7 @@
     "12.3-pkg-latest-aarch64": {
       "app_version": "12.3.3",
       "arch": "aarch64",
-      "generated": "2026-11-04T13:47:52Z",
+      "generated": "2026-11-19T05:45:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1876,7 +1876,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -1890,7 +1890,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
