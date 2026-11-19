@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T13:01:24Z",
+  "generated": "2026-11-19T08:46:53Z",
   "image": "mariadb",
   "tags": {
     "10.11-pkg-latest-amd64": {
       "app_version": "10.11.19",
       "arch": "amd64",
-      "generated": "2026-11-04T13:00:35Z",
+      "generated": "2026-11-19T08:40:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -352,14 +352,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -424,7 +424,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -438,7 +438,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
@@ -489,7 +489,7 @@
     "11.4-pkg-latest-amd64": {
       "app_version": "11.4.13",
       "arch": "amd64",
-      "generated": "2026-11-04T13:00:18Z",
+      "generated": "2026-11-19T08:40:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -836,14 +836,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -908,7 +908,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -922,7 +922,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
@@ -973,7 +973,7 @@
     "11.8-pkg-latest-amd64": {
       "app_version": "11.8.9",
       "arch": "amd64",
-      "generated": "2026-11-04T13:00:07Z",
+      "generated": "2026-11-19T08:46:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1320,14 +1320,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -1392,7 +1392,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1406,7 +1406,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
@@ -1457,7 +1457,7 @@
     "12.3-pkg-latest-amd64": {
       "app_version": "12.3.3",
       "arch": "amd64",
-      "generated": "2026-11-04T12:59:55Z",
+      "generated": "2026-11-19T08:39:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1804,14 +1804,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -1876,7 +1876,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1890,7 +1890,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1"
+            "version": "3.5.1_1"
           },
           {
             "licenses": [
