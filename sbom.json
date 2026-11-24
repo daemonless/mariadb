@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-19T08:46:53Z",
+  "generated": "2026-11-24T10:50:38Z",
   "image": "mariadb",
   "tags": {
     "10.11-pkg-latest-amd64": {
-      "app_version": "10.11.19",
+      "app_version": "10.11.20",
       "arch": "amd64",
-      "generated": "2026-11-19T08:40:00Z",
+      "generated": "2026-11-24T10:47:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -299,7 +299,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -396,14 +397,14 @@
               "GPLv2"
             ],
             "name": "mariadb1011-client",
-            "version": "10.11.19"
+            "version": "10.11.20"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mariadb1011-server",
-            "version": "10.11.19"
+            "version": "10.11.20"
           },
           {
             "licenses": [
@@ -424,7 +425,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -438,7 +439,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1_1"
+            "version": "3.5.2"
           },
           {
             "licenses": [
@@ -487,9 +488,9 @@
       }
     },
     "11.4-pkg-latest-amd64": {
-      "app_version": "11.4.13",
+      "app_version": "11.4.14",
       "arch": "amd64",
-      "generated": "2026-11-19T08:40:42Z",
+      "generated": "2026-11-24T10:47:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -750,7 +751,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -783,7 +784,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -880,14 +882,14 @@
               "GPLv2"
             ],
             "name": "mariadb114-client",
-            "version": "11.4.13"
+            "version": "11.4.14"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mariadb114-server",
-            "version": "11.4.13"
+            "version": "11.4.14"
           },
           {
             "licenses": [
@@ -908,7 +910,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -922,7 +924,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1_1"
+            "version": "3.5.2"
           },
           {
             "licenses": [
@@ -971,9 +973,9 @@
       }
     },
     "11.8-pkg-latest-amd64": {
-      "app_version": "11.8.9",
+      "app_version": "11.8.10",
       "arch": "amd64",
-      "generated": "2026-11-19T08:46:12Z",
+      "generated": "2026-11-24T10:47:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1234,7 +1236,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -1267,7 +1269,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -1364,14 +1367,14 @@
               "GPLv2"
             ],
             "name": "mariadb118-client",
-            "version": "11.8.9"
+            "version": "11.8.10"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mariadb118-server",
-            "version": "11.8.9"
+            "version": "11.8.10"
           },
           {
             "licenses": [
@@ -1392,7 +1395,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -1406,7 +1409,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1_1"
+            "version": "3.5.2"
           },
           {
             "licenses": [
@@ -1455,9 +1458,9 @@
       }
     },
     "12.3-pkg-latest-amd64": {
-      "app_version": "12.3.3",
+      "app_version": "12.3.4",
       "arch": "amd64",
-      "generated": "2026-11-19T08:39:48Z",
+      "generated": "2026-11-24T10:49:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1718,7 +1721,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -1751,7 +1754,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -1848,14 +1852,14 @@
               "GPLv2"
             ],
             "name": "mariadb123-client",
-            "version": "12.3.3"
+            "version": "12.3.4"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mariadb123-server",
-            "version": "12.3.3"
+            "version": "12.3.4"
           },
           {
             "licenses": [
@@ -1876,7 +1880,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -1890,7 +1894,7 @@
               "GPLv3+"
             ],
             "name": "rsync",
-            "version": "3.5.1_1"
+            "version": "3.5.2"
           },
           {
             "licenses": [
