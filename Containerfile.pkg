@@ -31,10 +31,11 @@ LABEL org.opencontainers.image.title="MariaDB" \
       io.daemonless.packages="${PACKAGES}"
 
 # Install MariaDB
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Create directories (LinuxServer-compatible paths)
 RUN mkdir -p /config/databases /config/log/mysql /var/run/mysql /run/secrets /docker-entrypoint-initdb.d && \
