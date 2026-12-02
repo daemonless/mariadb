@@ -18,15 +18,8 @@ Drop-in replacement for MySQL built by the original authors — extends core MyS
 | **Source** | [https://github.com/MariaDB/server](https://github.com/MariaDB/server) |
 | **Website** | [https://mariadb.org/](https://mariadb.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `10.11` / `10.11-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `11.4` / `11.4-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `11.8` / `11.8-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `12.3` / `12.3-pkg-latest` / `latest` / `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -123,6 +116,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **MariaDB** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install mariadb
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -174,6 +175,14 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `3306` | TCP | MariaDB port |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `10.11` / `10.11-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `11.4` / `11.4-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `11.8` / `11.8-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `12.3` / `12.3-pkg-latest` / `latest` / `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
